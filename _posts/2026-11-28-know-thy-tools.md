@@ -1,4 +1,7 @@
-# Know thy tools
+---
+title: "Know thy tools"
+date: 2026-11-28
+---
 
 At work I've been making noise for a few months about how dependant we are as a company on Claude Code.
 
@@ -19,5 +22,3 @@ The latter situation is going to be obvious, but how would you detect the former
 Do you know your critical tools?
 
 Or do they know you?
-
-

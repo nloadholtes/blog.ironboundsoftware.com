@@ -1,4 +1,7 @@
-# Holiday vs todoist
+---
+title: "Holiday vs todoist"
+date: 2026-11-30
+---
 
 So after a wonderful little Thanksgiving break it is now Monday morning and I am staring at the trainwreckage that is my Todoist list for today.
 
@@ -13,4 +16,3 @@ The list is still a mile long.
 I should probably stop procrastinating and knock some of them out.
 
 -PS: This post was an item on that list, so I am "knocking them out"
-

@@ -1,4 +1,7 @@
-# Is productivity meaningless?
+---
+title: "Is productivity meaningless?"
+date: 2026-12-01
+---
 
 In the good old days of 8 months ago, I liked to use my Github graph as sort of a "Temperature Gauge" for my productivity.
 
@@ -15,4 +18,3 @@ Part of this problem might be answering the question of how does a traditional s
 I see verification as a critical task, but how do you present that in a way that shows your efforts with it are productive to the orginaization as a whole?
 
 So many questions.
-

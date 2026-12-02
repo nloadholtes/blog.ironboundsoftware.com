@@ -1,4 +1,7 @@
-# Monotasking
+---
+title: "Monotasking"
+date: 2026-12-02
+---
 
 Forever I have heard people going on about multitasking. How important or what and advantage it is to do multiple things at once.
 
@@ -11,4 +14,3 @@ Overall, I think the best definition I've heard for multitasking is "Doing multi
 These days I try to do "Monotasking", which is just focusing on 1 thing. It is a challenge both mentally and in people's expectations. Society is so used to having things right now, that there's an implicit pressure to make things happen. For example, notifications on phones push us to stop what we are doing and pay attention to something else. Screens in general pull us away from conversations with people in front of us in order to engage with strangers on the internet about topics that don't matter.
 
 Am I any good at monotasking? I wish. It is a challenge to get that focus. But it is where I think I need to go.
-

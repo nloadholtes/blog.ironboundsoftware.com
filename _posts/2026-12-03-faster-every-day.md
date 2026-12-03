@@ -1,4 +1,7 @@
-# Faster every day
+---
+title: "Faster every day"
+date: 2026-12-03
+---
 
 It seems like technology is accelerating every day.
 
@@ -9,4 +12,3 @@ If encryption really is broken (that's todays concern) then we are in for a wild
 Its starting to become like reviewing PRs: at some point we have to step up a level and look at the general direction and not the specific implementation details.
 
 What a change.
-

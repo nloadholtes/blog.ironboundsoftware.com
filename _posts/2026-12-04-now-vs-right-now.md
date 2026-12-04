@@ -1,4 +1,7 @@
-# Now vs Right Now
+---
+title: "Now vs Right Now"
+date: 2026-12-04
+---
 
 For some reason when I'm at work, if someone asks me for something I feel compelled to jump on that right away.
 
@@ -11,4 +14,3 @@ This is especially apparent to me when I need something and I don't get a respon
 So I need learn to slow my roll. I also need to learn to use a calendar and do some timeblocking. doing that will also probably help me cut down on the number of "in flight" items I have.
 
 Hmmm, sounds like I just proposed the solution to my problems...
-

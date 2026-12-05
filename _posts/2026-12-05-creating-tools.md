@@ -1,4 +1,7 @@
-# Creating tools
+---
+title: "Creating tools"
+date: 2026-12-05
+---
 
 _(Today is the first day during this challenge where I had to look at my list I made of potential topics. That's kind of impressive, I guess I have more to say off the cuff than I realized.)_
 
@@ -22,4 +25,3 @@ Here's a quick run down of some tools I have made over the years:
 And I'm sure there's a ton I'm leaving out. I like to do lots of things as experiments, and occasionally one of those will resonate so strong it becomes a day-to-day tool (like the Linux VM one).
 
 Humans are tool makers. Let's keep making.
-

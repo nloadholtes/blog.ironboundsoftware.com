@@ -1,4 +1,7 @@
-# Priorities
+---
+title: "Priorities"
+date: 2026-12-09
+---
 
 Another short-and-sweet one today from the road. Define your priorities and then defend them.
 

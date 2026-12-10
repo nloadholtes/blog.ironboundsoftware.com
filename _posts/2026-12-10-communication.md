@@ -1,4 +1,7 @@
-# Communication in person
+---
+title: "Communication in person"
+date: 2026-12-10
+---
 
 As a remote worker I like to joke that "I didn't talk to anyone today" when I have one of those I-didn't-leave-the-house days.
 

@@ -1,4 +1,7 @@
-# Finding your people
+---
+title: "Finding your people"
+date: 2026-12-11
+---
 
 So many times I hear people going on about how important it is to "find the best job" or to "go to the right school". I like to think more in terms of "finding my people".
 

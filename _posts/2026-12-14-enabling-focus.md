@@ -1,4 +1,7 @@
-# Enabling Focus
+---
+title: "Enabling Focus"
+date: 2026-12-14
+---
 
 As a follow-on to my thought the other day about [monotasking](https://blog.ironboundsoftware.com/2026/12/monotasking), getting focus is essential these days. Especially for me, if I am not focused I feel like I didn't accomplish as much.
 

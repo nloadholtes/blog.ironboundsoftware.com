@@ -1,4 +1,7 @@
-# There's no place like home
+---
+title: "There's no place like home"
+date: 2026-12-13
+---
 
 That's my observation of the day. Coming back I had a ton of ideas or at least the will to write them down.
 

@@ -1,4 +1,7 @@
-# Fighting complexity
+---
+title: "Fighting complexity"
+date: 2026-12-16
+---
 
 One of the things that's kinda worked against me in my programming career is my allergy to complexity.
 
@@ -13,4 +16,3 @@ With the rise of LLM's, I'm starting to wonder more about complexity. If we are 
 The danger I see at the moment is when developers just accept the code that's given to them without asking a few core questions. For the most part you don't need the latest-and-greatest model to produce high quality products. You need to question assumptions and craft excellent requests that can be externally checked.
 
 Fight that urge to give in to the complexity that lurks everywhere. Encourage your agents to clean up messes and not just bandaid over them.
-

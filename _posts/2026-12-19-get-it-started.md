@@ -1,4 +1,7 @@
-# Get it started
+---
+title: "Get it started"
+date: 2026-12-19
+---
 
 Action. 
 
@@ -15,4 +18,3 @@ But it all started with 1 action.
 Ideas are great. Unless they just sit there... or evaporate out of your head.
 
 YOU must take that first step. Get Action as Teddy Roosevelt once said.
-

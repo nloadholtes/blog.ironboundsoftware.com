@@ -12,7 +12,7 @@ From time to time I'll probably post something about small businesses (its a top
 * Computing efficently or with reduced resources
 * How AI can be used to make our future better
 
-Thanks for checking it out! Be sure to sign up for the monthly newsletter. Not only is it a roundup of these posts, but I also include links to interesting articles.
+Thanks for checking it out!
 
 <!--
 I have put my current project [Remote Matcher](https://remotematcher.com){:target="blank"} on hold for a little while. Just too many things going on at the moment. It is still "open for business" so if you are interested in remote work, go check it out!

@@ -1,4 +1,7 @@
-# Dead Internet Theory
+---
+title: "Dead Internet Theory"
+date: 2026-12-21
+---
 
 I first heard about the Dead Internet Theory (or DIT) a few years ago. It basically posits that a lot or most of the stuff you see online is the results of bots or scripts posting things.
 
@@ -13,5 +16,3 @@ In the earliest days, the internet was all machine-to-machine communication. Syn
 Now, we have the machines, trained in our image, running loose on the network. Doing things on our behalf. Maybe this is the rise of a new order in a way: the machines can handle the communication layer, and keep us focused on our tasks. Lord knows I've gone to research something for a project and then gotten distracted and wound up surfing the internet for hours before realizing I had used up all my time.
 
 So now maybe there's an opportunity to have the bots help us produce better, more focused work. Human communications have always been polluted by bad actors (misinformation, witholding access to texts, propaganda, etc.) but maybe the agents aren't that. Maybe the internet as we know it is is "dead", but this death is giving rise to a new type of internet.
- 
-

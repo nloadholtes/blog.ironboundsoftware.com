@@ -2,7 +2,7 @@
 layout:     post
 title:      "From programmer to entrepreneur"
 date:       2016-12-19 09:49:15
-author:     nickadmin
+author:     nick
 categories: ent,entrepreneur
 tags:  
 permalink: /2016/12/19/from-programmer-to-entrepreneur/

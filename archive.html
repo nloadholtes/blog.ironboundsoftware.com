@@ -1,0 +1,88 @@
+---
+layout: default
+title: Archive
+permalink: /archive/
+description: Every post on Possibility and Probability, organized by year and month.
+---
+{% comment %}
+  Year -> month -> post drilldown, generated entirely by Liquid at build time
+  (works with GitHub Pages' safe mode; no plugins needed).
+  Uses native <details>/<summary>, so it works without JavaScript.
+{% endcomment %}
+{% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+
+<style>
+  .archive-jump { margin: 0 0 1.5em; line-height: 1.8; }
+  .archive-jump a { margin-right: .6em; white-space: nowrap; }
+  .archive details { margin: .2em 0; }
+  .archive summary { cursor: pointer; list-style: none; }
+  .archive summary::-webkit-details-marker { display: none; }
+  .archive summary::before { content: "+ "; color: #b5e853; font-family: monospace; }
+  .archive details[open] > summary::before { content: "- "; }
+  .archive .year > summary { font-size: 1.3em; font-weight: bold; color: #b5e853; }
+  .archive .month { margin-left: 1.5em; }
+  .archive .month > summary { color: #eaeaea; }
+  .archive .count { color: #888; font-size: .85em; font-weight: normal; }
+  .archive ul { margin: .3em 0 .8em 1.5em; padding-left: 1em; }
+  .archive li { margin: .25em 0; }
+  .archive .day { color: #888; font-family: monospace; margin-right: .5em; }
+  .archive-controls button {
+    background: none; border: 1px dashed #b5e853; color: #b5e853;
+    font: inherit; padding: .2em .8em; cursor: pointer; margin-right: .5em;
+  }
+</style>
+
+<h1>Archive</h1>
+<p>{{ site.posts | size }} posts, {{ site.posts.last.date | date: "%Y" }} &ndash; {{ site.posts.first.date | date: "%Y" }}.
+Pick a year, then a month.</p>
+
+<p class="archive-jump">
+{% for year in years %}<a href="#y{{ year.name }}">{{ year.name }}</a> {% endfor %}
+</p>
+
+<p class="archive-controls">
+  <button type="button" data-toggle="open">expand all</button>
+  <button type="button" data-toggle="close">collapse all</button>
+</p>
+
+<div class="archive">
+{% for year in years %}
+<details class="year" id="y{{ year.name }}"{% if forloop.first %} open{% endif %}>
+  <summary>{{ year.name }}/ <span class="count">({{ year.items | size }})</span></summary>
+  {% assign months = year.items | group_by_exp: "p", "p.date | date: '%m'" %}
+  {% for month in months %}
+  <details class="month"{% if forloop.first and forloop.parentloop.first %} open{% endif %}>
+    <summary>{{ month.items.first.date | date: "%m-%B" }}/ <span class="count">({{ month.items | size }})</span></summary>
+    <ul>
+    {% for post in month.items %}
+      <li><span class="day">{{ post.date | date: "%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title | default: post.slug }}</a></li>
+    {% endfor %}
+    </ul>
+  </details>
+  {% endfor %}
+</details>
+{% endfor %}
+</div>
+
+<script>
+  // Expand/collapse all, and open the right year when arriving via #yYYYY.
+  (function () {
+    var all = document.querySelectorAll('.archive details');
+    document.querySelectorAll('.archive-controls button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var open = b.dataset.toggle === 'open';
+        all.forEach(function (d) { d.open = open; });
+      });
+    });
+    function openFromHash() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el && el.tagName === 'DETAILS') {
+        el.open = true;
+        var firstMonth = el.querySelector('details.month');
+        if (firstMonth) firstMonth.open = true;
+      }
+    }
+    window.addEventListener('hashchange', openFromHash);
+    openFromHash();
+  })();
+</script>

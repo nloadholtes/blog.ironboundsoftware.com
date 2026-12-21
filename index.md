@@ -36,4 +36,6 @@ Here are the latest posts
 <hr>
 {% endfor %}
 
+Looking for something older? [Browse all {{ site.posts | size }} posts in the archive &rarr;](/archive/)
+
 Thanks for visiting!

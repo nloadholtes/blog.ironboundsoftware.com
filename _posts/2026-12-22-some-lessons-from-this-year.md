@@ -1,4 +1,7 @@
-# Some lessons from this year
+---
+title: "Some lessons from this year"
+date: 2026-12-22
+---
 
 Quite a year, huh? Here in no particular order are some things I've learned. Or honestly probably relearned.
 
@@ -16,5 +19,3 @@ Quite a year, huh? Here in no particular order are some things I've learned. Or 
 - Stop listening to people who just bitch non-stop. They are miserable, but you don't have to join them
 - Its ok to let people be wrong about things that don't affect me
 - Tomorrow is another day, and I can make it completely different than today
-
-

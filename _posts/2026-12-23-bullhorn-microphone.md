@@ -1,4 +1,7 @@
-# Bullhorn Microphone
+---
+title: "Bullhorn Microphone"
+date: 2026-12-23
+---
 
 People have always had opinions.
 
@@ -9,4 +12,3 @@ And sadly social media acts both as a bullhorn, broadcasting so every can hear..
 That's something I'm trying to keep in mind these days: just because some rando has an opinion it doesn't mean I need to listen to it. Maybe they are a troll. Maybe they are misinformed. Maybe it is just an opinion.
 
 In any case, I should just let it go.
-

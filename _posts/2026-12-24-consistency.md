@@ -1,4 +1,7 @@
-# Consistency
+---
+title: "Consistency"
+date: 2026-12-24
+---
 
 I am a little surprised that I've managed to keep posting to this blog as much as I have the last 30 days or so. (I haven't actually counted)
 
@@ -9,4 +12,3 @@ Some of this is probably better organization or routines, but a big part of it i
 As I write this I am sore because of a long walk I took yesterday. At the end of it I realized its been 2 weeks since I did any exercise. Clearly some consistency there would be good.
 
 so my message to you today is: find what you want to be consistent in and work on it. Daily.
-

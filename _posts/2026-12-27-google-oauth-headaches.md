@@ -1,4 +1,7 @@
-# Google OAuth headaches
+---
+title: "Google OAuth headaches"
+date: 2026-12-27
+---
 
 For the 3rd or 4th time I have run into the same situation:
 - I want to make an app that needs some Google OAuth permission that's unusual
@@ -13,4 +16,3 @@ Considering the amount of Slop and outright bad stuff on Youtube, it surprising 
 So once again my intrepid AI is here to keep my blood pressure lower and re-write a pretty imporant step in my application's flow (and add extra steps for the users).
 
 Its infuriating.
-

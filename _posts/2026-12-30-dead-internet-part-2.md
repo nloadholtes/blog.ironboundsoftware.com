@@ -1,4 +1,7 @@
-# Dead Internet Theory part 2
+---
+title: "Dead Internet Theory part 2"
+date: 2026-12-30
+---
 
 Its a common pass time to bag on LinkedIn, but I think it is an under utilized resource and more people would benefit from not sleeping on it.
 

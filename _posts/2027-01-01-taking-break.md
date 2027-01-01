@@ -1,4 +1,7 @@
-# Taking breaks
+---
+title: "Taking breaks"
+date: 2027-01-01
+---
 
 Well, I set out to write daily for 30 days. I smashed right through that goal.
 
